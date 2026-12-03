@@ -1,7 +1,7 @@
 {
  "canal": {
   "inscritos": 5100,
-  "visualizacoes": 1477064
+  "visualizacoes": 1477893
  },
  "videos": [
   {
@@ -43,7 +43,7 @@
   {
    "id": "MyyfDvOlFxo",
    "titulo_original": "FORRÓ — NORDESTE NÃO É MISÉRIA | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 41000,
+   "views": 42000,
    "publicado": "2026-10-24",
    "duracao": "5:34",
    "familia": "Forró",
@@ -79,7 +79,7 @@
   {
    "id": "dBTr5cjn7jQ",
    "titulo_original": "Embolada — Os Dez  Mandamentos do Corno | Relançamento 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 464,
+   "views": 466,
    "publicado": "2026-10-02",
    "duracao": "4:04",
    "familia": "Embolada",
@@ -139,7 +139,7 @@
   {
    "id": "28buD2qwJXA",
    "titulo_original": "Cordel da Velhinha e o Chapéu na Rodoviária | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 412,
+   "views": 414,
    "publicado": "2026-09-05",
    "duracao": "3:21",
    "familia": "Cordel",
@@ -187,7 +187,7 @@
   {
    "id": "QuXin8zLrGU",
    "titulo_original": "Forró — Os Anjos do Brasil (Tudo Termina em EL) | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 267,
+   "views": 268,
    "publicado": "2026-07-31",
    "duracao": "3:39",
    "familia": "Forró",
@@ -247,7 +247,7 @@
   {
    "id": "hV1soHbcrx4",
    "titulo_original": "Forró Cômico — Sogra Não É Parente, É Prova de Fé | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 821,
+   "views": 823,
    "publicado": "2026-06-21",
    "duracao": "3:19",
    "familia": "Forró",
@@ -271,7 +271,7 @@
   {
    "id": "jJQqPG1aehk",
    "titulo_original": "Forró — Oração dos Homens | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 716,
+   "views": 717,
    "publicado": "2026-06-11",
    "duracao": "4:32",
    "familia": "Forró",
@@ -283,7 +283,7 @@
   {
    "id": "mdPps42wgcw",
    "titulo_original": "Forró — Quem Nunca? | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 910,
+   "views": 912,
    "publicado": "2026-05-31",
    "duracao": "4:55",
    "familia": "Forró",
@@ -499,7 +499,7 @@
   {
    "id": "vkAD2pQjjBQ",
    "titulo_original": "Forró Vaquejada — Confissão de Vaqueiro | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 760,
+   "views": 761,
    "publicado": "2026-03-22",
    "duracao": "5:04",
    "familia": "Vaquejada",
@@ -1087,7 +1087,7 @@
   {
    "id": "O3GWCtbH6B4",
    "titulo_original": "Pisadinha — A Vida do Homem Domado | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 19000,
+   "views": 20000,
    "publicado": "2025-11-28",
    "duracao": "3:15",
    "familia": "Pisadinha",
@@ -1289,5 +1289,5 @@
    "repetido": false
   }
  ],
- "atualizado_em": "2026-12-02T06:51+00:00"
+ "atualizado_em": "2026-12-03T11:28+00:00"
 }
