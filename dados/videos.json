@@ -1,7 +1,7 @@
 {
  "canal": {
   "inscritos": 5110,
-  "visualizacoes": 1486187
+  "visualizacoes": 1486939
  },
  "videos": [
   {
@@ -31,7 +31,7 @@
   {
    "id": "Z4zLZufQiyA",
    "titulo_original": "Forró e Vaquejada — Completamente Vaqueiro | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 545,
+   "views": 547,
    "publicado": "2026-11-01",
    "duracao": "6:18",
    "familia": "Vaquejada",
@@ -91,7 +91,7 @@
   {
    "id": "dBTr5cjn7jQ",
    "titulo_original": "Embolada — Os Dez  Mandamentos do Corno | Relançamento 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 494,
+   "views": 496,
    "publicado": "2026-10-02",
    "duracao": "4:04",
    "familia": "Embolada",
@@ -127,7 +127,7 @@
   {
    "id": "wGqRw_rLK8Y",
    "titulo_original": "Medo de Amar, Amar Sem Medo | Forró e Vaquejada | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 882,
+   "views": 883,
    "publicado": "2026-09-13",
    "duracao": "4:00",
    "familia": "Vaquejada",
@@ -151,7 +151,7 @@
   {
    "id": "28buD2qwJXA",
    "titulo_original": "Cordel da Velhinha e o Chapéu na Rodoviária | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 431,
+   "views": 434,
    "publicado": "2026-09-05",
    "duracao": "3:21",
    "familia": "Cordel",
@@ -283,7 +283,7 @@
   {
    "id": "jJQqPG1aehk",
    "titulo_original": "Forró — Oração dos Homens | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 738,
+   "views": 740,
    "publicado": "2026-06-10",
    "duracao": "4:32",
    "familia": "Forró",
@@ -752,7 +752,7 @@
    "id": "SkGykgYw7h8",
    "titulo_original": "Embolada –  O ZÉ PAVIO RECLAMA DE NOVO! | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
    "views": 3600,
-   "publicado": "2026-01-16",
+   "publicado": "2026-01-15",
    "duracao": "2:29",
    "familia": "Embolada",
    "genero": "Embolada",
@@ -943,7 +943,7 @@
   {
    "id": "xupaAxzcIII",
    "titulo_original": "Forró — Preço Igual no Enterro Forró arretado ganância, humor e lições da vida prepare-se pra rir!",
-   "views": 12000,
+   "views": 13000,
    "publicado": "2025-12-22",
    "duracao": "3:31",
    "familia": "Forró",
@@ -1301,5 +1301,5 @@
    "repetido": false
   }
  ],
- "atualizado_em": "2026-12-15T06:34+00:00"
+ "atualizado_em": "2026-12-16T04:17+00:00"
 }
