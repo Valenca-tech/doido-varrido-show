@@ -1,13 +1,13 @@
 {
  "canal": {
   "inscritos": 5110,
-  "visualizacoes": 1487088
+  "visualizacoes": 1487516
  },
  "videos": [
   {
    "id": "PCmWjlea3MM",
    "titulo_original": "Fui desmonetizado! Olha a gambiarra que fiz para tentar salvar meu canal 😂",
-   "views": 35,
+   "views": 36,
    "publicado": "2026-12-06",
    "duracao": "2:55",
    "familia": "Outros",
@@ -31,7 +31,7 @@
   {
    "id": "Z4zLZufQiyA",
    "titulo_original": "Forró e Vaquejada — Completamente Vaqueiro | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 548,
+   "views": 549,
    "publicado": "2026-11-01",
    "duracao": "6:18",
    "familia": "Vaquejada",
@@ -163,7 +163,7 @@
   {
    "id": "GXHpYcqK0ZE",
    "titulo_original": "Forró e Vaquejada — A Morena É a Máquina | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 992,
+   "views": 993,
    "publicado": "2026-08-29",
    "duracao": "3:09",
    "familia": "Vaquejada",
@@ -259,7 +259,7 @@
   {
    "id": "hV1soHbcrx4",
    "titulo_original": "Forró Cômico — Sogra Não É Parente, É Prova de Fé | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 858,
+   "views": 859,
    "publicado": "2026-06-21",
    "duracao": "3:19",
    "familia": "Forró",
@@ -272,7 +272,7 @@
    "id": "Qx3fGu83VIE",
    "titulo_original": "Embolada — Antônimo de Fumo é Vortemo | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
    "views": 2900,
-   "publicado": "2026-06-18",
+   "publicado": "2026-06-17",
    "duracao": "5:52",
    "familia": "Embolada",
    "genero": "Embolada",
@@ -511,7 +511,7 @@
   {
    "id": "vkAD2pQjjBQ",
    "titulo_original": "Forró Vaquejada — Confissão de Vaqueiro | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 780,
+   "views": 781,
    "publicado": "2026-03-22",
    "duracao": "5:04",
    "familia": "Vaquejada",
@@ -740,7 +740,7 @@
    "id": "FtscifmWlWY",
    "titulo_original": "Pisadinha — Garçom, Tem Pitú??? | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
    "views": 2200,
-   "publicado": "2026-01-17",
+   "publicado": "2026-01-16",
    "duracao": "2:53",
    "familia": "Pisadinha",
    "genero": "Pisadinha",
@@ -1087,7 +1087,7 @@
   {
    "id": "lWEHNwlavLQ",
    "titulo_original": "Cordel – Zé Pavio \"Merda Viva\" cordel cômico do sertão que vai te fazer rir alto",
-   "views": 8000,
+   "views": 8100,
    "publicado": "2025-11-29",
    "duracao": "3:02",
    "familia": "Cordel",
@@ -1301,5 +1301,5 @@
    "repetido": false
   }
  ],
- "atualizado_em": "2026-12-16T19:25+00:00"
+ "atualizado_em": "2026-12-17T15:46+00:00"
 }
