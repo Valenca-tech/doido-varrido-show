@@ -1,7 +1,7 @@
 {
  "canal": {
   "inscritos": 5110,
-  "visualizacoes": 1495456
+  "visualizacoes": 1495950
  },
  "videos": [
   {
@@ -19,7 +19,7 @@
   {
    "id": "JB5wK_EwP6o",
    "titulo_original": "PIADAS DO VILAREJO BURACO FUNDO QUE VÃO TE FAZER CHORAR DE RIR!  VOL:5 | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 101,
+   "views": 102,
    "publicado": "2026-11-15",
    "duracao": "9:51",
    "familia": "Outros",
@@ -91,7 +91,7 @@
   {
    "id": "dBTr5cjn7jQ",
    "titulo_original": "Embolada — Os Dez  Mandamentos do Corno | Relançamento 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 555,
+   "views": 557,
    "publicado": "2026-10-02",
    "duracao": "4:04",
    "familia": "Embolada",
@@ -283,7 +283,7 @@
   {
    "id": "jJQqPG1aehk",
    "titulo_original": "Forró — Oração dos Homens | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 750,
+   "views": 751,
    "publicado": "2026-06-10",
    "duracao": "4:32",
    "familia": "Forró",
@@ -380,7 +380,7 @@
    "id": "mLL4TA0IvEc",
    "titulo_original": "Forró Vaquejada — São Bento do Una, Meu Eterno Abrigo | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
    "views": 2000,
-   "publicado": "2026-04-30",
+   "publicado": "2026-04-29",
    "duracao": "4:21",
    "familia": "Vaquejada",
    "genero": "Forró Vaquejada",
@@ -439,7 +439,7 @@
   {
    "id": "s8GalJ_fbB8",
    "titulo_original": "Forro — SEMI NOVO | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 413,
+   "views": 414,
    "publicado": "2026-04-14",
    "duracao": "3:36",
    "familia": "Forró",
@@ -559,7 +559,7 @@
   {
    "id": "hObhE4K1JmY",
    "titulo_original": "Forró Vaquejada — Saudades Que Machuca | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 966,
+   "views": 967,
    "publicado": "2026-03-09",
    "duracao": "4:12",
    "familia": "Vaquejada",
@@ -979,7 +979,7 @@
   {
    "id": "IayhUOhtnMg",
    "titulo_original": "Forró — Nem Chorar Eu Posso! Um forró cômico pra rir da própria confusão | 𝓢𝓲𝓵𝓯𝓪𝓻𝓷𝓷𝓮𝔂 𝓥𝓪𝓵𝓮𝓷𝓬̧𝓪",
-   "views": 7000,
+   "views": 7100,
    "publicado": "2025-12-17",
    "duracao": "2:19",
    "familia": "Forró",
@@ -1147,7 +1147,7 @@
   {
    "id": "Aysl22G1yvo",
    "titulo_original": "Forró — Boteco Nutella Não Dá, Meu Fio! – Eu quero boteco raiz, com cadeira de plástico",
-   "views": 7500,
+   "views": 7600,
    "publicado": "2025-11-15",
    "duracao": "3:06",
    "familia": "Forró",
@@ -1301,5 +1301,5 @@
    "repetido": false
   }
  ],
- "atualizado_em": "2026-12-28T19:58+00:00"
+ "atualizado_em": "2026-12-29T17:12+00:00"
 }
